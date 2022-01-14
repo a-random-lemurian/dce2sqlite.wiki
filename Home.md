@@ -55,7 +55,15 @@ This sets your mode to `box`, which makes the results look nicer.
 
 Copy this SQL statement:
 ```sql
-SELECT content, COUNT(*) as EmojiInstances FROM messages WHERE content like ':%:' GROUP BY content ORDER by EmojiInstances DESC LIMIT 50;
+  SELECT content,
+         COUNT(*)
+      AS EmojiInstances 
+    FROM messages 
+   WHERE content 
+    LIKE ':%:' 
+GROUP BY content
+ORDER BY EmojiInstances DESC
+   LIMIT 50;
 ```
 
 And paste it in the prompt.
