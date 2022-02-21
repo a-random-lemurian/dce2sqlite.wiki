@@ -70,4 +70,6 @@ And paste it in the prompt.
 
 You'll see some results. What SQLite has given you is a count of how many times each emoji has been used in the server.
 
-And you're done. Enjoy your archive!
+And you're done. Enjoy your archive.
+
+Consider learning how to use SQL to get more out of your archive. Your SQLite database file is powerful, and to unlock it's power and get to know your Discord servers on a larger scale, learn SQL, you must.
